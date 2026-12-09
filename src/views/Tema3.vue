@@ -293,7 +293,7 @@
             img(src='@/assets/curso/temas/t3/img26.png', alt='').m-auto
       figure(data-aos="zoom-in").mb-0
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/kIzh1pWl3GI?si=Ak2ZKUv2rb0HFSR6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. “Del dato satelital al índice de vegetación: herramientas para su cálculo”
 
 </template>
